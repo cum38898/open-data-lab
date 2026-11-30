@@ -2,7 +2,7 @@
  "id": "hokkaido",
  "queries": ["北海道"],
  "since": "2023-01-01",
- "fetched_at": "2026-11-29T10:23+09:00",
+ "fetched_at": "2026-11-30T11:00+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122205124X00420261111_036", "2026-11-11", "衆", "文部科学委員会", "浮島智子", "中道", null, 0],

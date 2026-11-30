@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T10:21+09:00",
+ "generated": "2026-11-30T10:58+09:00",
  "items": [
   {
    "id": "a0WJ200000CDOuuMAH",
@@ -2471,7 +2471,7 @@
      "様式第1別紙（試験研究機関等（大学等）申請用）●●●(●●●には申請者名を入れてください).xlsx"
     ]
    },
-   "detail_fetched": "2026-11-22"
+   "detail_fetched": "2026-11-30"
   },
   {
    "id": "a0WJ200000CDYBxMAP",
@@ -2670,7 +2670,7 @@
     "institution_name": "小規模事業者持続化補助金＜創業型＞",
     "attachments": []
    },
-   "detail_fetched": "2026-11-22"
+   "detail_fetched": "2026-11-30"
   },
   {
    "id": "a0WJ200000CDXmVMAX",
@@ -9102,40 +9102,6 @@
     "target_area_search": "全国",
     "target_number_of_employees": "従業員数の制約なし",
     "title": "「バイオものづくりにおける環境価値等の可視化と市場形成に関する調査」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYi8MAH",
-   "sig": "dd93ac9155d1",
-   "row": {
-    "acceptance_end_datetime": "2026-06-02T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-12T05:00:00.000Z",
-    "id": "a0WJ200000CDYi8MAH",
-    "institution_name": null,
-    "name": "S-00008981",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "【令和８年度当初】国立公園等多言語解説等整備事業（国立公園等資源整備事業費補助金）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYeVMAX",
-   "sig": "6d4db473a712",
-   "row": {
-    "acceptance_end_datetime": "2026-06-02T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-12T05:00:00.000Z",
-    "id": "a0WJ200000CDYeVMAX",
-    "institution_name": null,
-    "name": "S-00008910",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "【令和８年度当初】国立公園等利用拠点滞在環境等上質化事業（国立公園等資源整備事業費補助金）"
    },
    "detail": null,
    "detail_fetched": null
