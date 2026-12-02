@@ -2,7 +2,7 @@
  "id": "shoshika",
  "queries": ["少子化"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-01T18:26+09:00",
+ "fetched_at": "2026-12-03T01:16+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122205124X00420261111_100", "2026-11-11", "衆", "文部科学委員会", "渡辺藍理", "参政党", null, 0],
