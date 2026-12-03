@@ -2,7 +2,7 @@
  "id": "hokkaido",
  "queries": ["北海道"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-03T01:17+09:00",
+ "fetched_at": "2026-12-04T05:37+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122204339X00320261119_070", "2026-11-19", "衆", "災害対策特別委員会", "関健一郎", "日本維新の会", null, 0],
