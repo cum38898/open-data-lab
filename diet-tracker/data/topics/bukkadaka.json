@@ -2,7 +2,7 @@
  "id": "bukkadaka",
  "queries": ["物価高"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-05T11:30+09:00",
+ "fetched_at": "2026-12-06T10:48+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122215206X00620261119_126", "2026-11-19", "参", "法務委員会", "仁比聡平", "日本共産党", null, 0],
