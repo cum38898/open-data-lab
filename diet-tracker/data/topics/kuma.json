@@ -2,7 +2,7 @@
  "id": "kuma",
  "queries": ["クマ被害", "ヒグマ"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-06T10:50+09:00",
+ "fetched_at": "2026-12-07T10:57+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214006X00220261105_033", "2026-11-05", "参", "環境委員会", "三上えり", "立憲民主・無所属", null, 0],

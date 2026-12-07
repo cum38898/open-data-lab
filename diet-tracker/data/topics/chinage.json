@@ -2,7 +2,7 @@
  "id": "chinage",
  "queries": ["賃上げ"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-06T10:48+09:00",
+ "fetched_at": "2026-12-07T10:56+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214536X00320261111_005", "2026-11-11", "参", "消費者問題に関する特別委員会", "若林洋平", "自由民主党・無所属の会", null, 0],
