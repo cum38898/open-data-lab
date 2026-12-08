@@ -2,7 +2,7 @@
  "id": "mynahoken",
  "queries": ["マイナ保険証"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-07T10:56+09:00",
+ "fetched_at": "2026-12-08T15:48+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122204260X00520261111_017", "2026-11-11", "衆", "厚生労働委員会", "三浦明", null, "厚生労働省政策統括官", 0],

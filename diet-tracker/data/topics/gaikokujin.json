@@ -2,7 +2,7 @@
  "id": "gaikokujin",
  "queries": ["外国人労働者", "育成就労"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-07T10:56+09:00",
+ "fetched_at": "2026-12-08T15:48+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122215206X00520261117_103", "2026-11-17", "参", "法務委員会", "安達悠司", "参政党", null, 0],
