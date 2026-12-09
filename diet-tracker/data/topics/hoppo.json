@@ -2,7 +2,7 @@
  "id": "hoppo",
  "queries": ["北方領土"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-08T15:49+09:00",
+ "fetched_at": "2026-12-09T13:53+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122215382X00320261120_131", "2026-11-20", "参", "沖縄・北方問題及び地方に関する特別委員会", "梅村みずほ", "参政党", null, 0],
