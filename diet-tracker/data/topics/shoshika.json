@@ -2,7 +2,7 @@
  "id": "shoshika",
  "queries": ["少子化"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-10T17:54+09:00",
+ "fetched_at": "2026-12-11T19:22+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122213950X00420261112_051", "2026-11-12", "参", "外交防衛委員会", "上田幸司", null, "防衛省人事教育局長", 0],
