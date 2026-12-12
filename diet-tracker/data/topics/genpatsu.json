@@ -2,7 +2,7 @@
  "id": "genpatsu",
  "queries": ["原発"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-11T19:23+09:00",
+ "fetched_at": "2026-12-12T19:36+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122213950X00520261119_112", "2026-11-19", "参", "外交防衛委員会", "平木大作", "公明党", null, 0],
