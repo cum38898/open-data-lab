@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:41+09:00",
+ "generated": "2026-12-14T18:03+09:00",
  "items": [
   {
    "id": "a0WJ200000CDOuuMAH",
@@ -31,7 +31,7 @@
      "R8年度交付要綱（地域における再エネ等由来水素利活用促進事業）.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0W2x000007Cos5EAC",
@@ -61,7 +61,7 @@
     "institution_name": "事業再構築補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDQEJMA5",
@@ -91,7 +91,7 @@
     "institution_name": "事業再構築補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ2000000qhOQMAY",
@@ -121,7 +121,7 @@
     "institution_name": "事業再構築補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0W5h00000UbU66EAF",
@@ -151,7 +151,7 @@
     "institution_name": "事業再構築補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0W5h00000GMgXBEA1",
@@ -181,7 +181,7 @@
     "institution_name": "事業再構築補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXK4MAP",
@@ -211,7 +211,7 @@
     "institution_name": "いわき市診療所開設・承継支援補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDJWIMA5",
@@ -241,7 +241,7 @@
     "institution_name": "申請練習用制度【補助金の支払いはありません】",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0W5h00000UaiqSEAR",
@@ -271,7 +271,7 @@
     "institution_name": "事業再構築補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDdtMMAT",
@@ -301,7 +301,7 @@
     "institution_name": "ものづくり補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYimMAH",
@@ -401,7 +401,7 @@
      "廃止石油坑井封鎖事業費補助金交付要綱（申請様式）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYSKMA5",
@@ -434,37 +434,7 @@
      "廃止石油坑井封鎖事業費補助金交付要綱（申請様式）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
-  },
-  {
-   "id": "a0WJ200000CDXFfMAP",
-   "sig": "f572b31b98e7",
-   "row": {
-    "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
-    "acceptance_start_datetime": "2025-03-31T15:00:00.000Z",
-    "id": "a0WJ200000CDXFfMAP",
-    "institution_name": null,
-    "name": "S-00007954",
-    "subsidy_max_limit": 70000000,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "京都市企業立地促進制度補助金［市内初進出支援制度］"
-   },
-   "detail": {
-    "subsidy_catch_phrase": "企業の京都市への初進出を支援！オフィス賃料最大2,000万円、京都市内居住の社員等の人数に応じて最大5,000万円を補助します！",
-    "detail": "<p><strong style=\"font-size: 12.8px;\">※J グランツで本補助金の申請受付を行っておりません。申請手続き等の詳細については、以下 HP をご確認ください。 </strong></p><p><a href=\"https://www.city.kyoto.lg.jp/sankan/page/0000296639.html\" target=\"_blank\" style=\"color: rgb(4, 105, 193);\">https://www.city.kyoto.lg.jp/sankan/page/0000296639.html</a></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p><span style=\"font-size: 12.8px;\">京都市における企業の立地を促進し、産業基盤の強化とともに雇用の場を確保し、産業の振興及び労働者の雇用の安定に寄与することを目的として、市外企業が市内に初めてオフィス等を設置する場合に、市内居住の常時雇用者数に応じて補助金を交付します。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■応募資格</strong></p><p><strong style=\"color: rgb(0, 111, 173);\">《補助対象者》</strong></p><p><span style=\"font-size: 12.8px;\">補助金の交付を受けることができる方は、 既に市外に事業所を設置しており、かつ、過去2年の間、市内に事業所を設置していない企業であること。ただし、次に掲げる方は対象としません。</span></p><ol><li><span style=\"font-size: 12.8px;\">京都市暴力団排除条例第2条第4号に規定する暴力団員等又は同条第5号に規定する暴力団密接関係者</span></li><li><span style=\"font-size: 12.8px;\">風俗営業等の規制及び業務の適正化等に関する法律に規定する性風俗関連特殊営業及びそれらに類似する業種を営む者</span></li><li><span style=\"font-size: 12.8px;\">営業に関して必要な認可等を取得していない者</span></li><li><span style=\"font-size: 12.8px;\">市町村税を滞納している者</span></li><li><span style=\"font-size: 12.8px;\">本市が補助金を交付するに当たり、社会的な信頼性及び公平性を損なうおそれがある者</span></li></ol><p><strong style=\"color: rgb(0, 111, 173); font-size: 12.8px;\">《補助対象事業》</strong></p><p><span style=\"font-size: 12.8px;\">補助対象者が市内にオフィス等を設置する事業（賃貸借の場合は契約期間が1年以上であるなど、長期の設置が見込まれる事業に限る。）を対象とします。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■補助金上限額</strong></p><p><span style=\"font-size: 12.8px;\">①賃料にかかる補助金　1年度当たり1,000万円（2年度分合計で最大2,000万円）です。</span></p><p><span style=\"font-size: 12.8px;\">②雇用にかかる補助金　1年度当たり2,500万円（2年度分合計で最大5,000万円）です。</span></p><p><strong style=\"color: rgb(0, 111, 173);\">《補助率》</strong></p><p>①賃料<span style=\"font-size: 12.8px;\">にかかる補助金</span></p><p><span style=\"font-size: 12.8px;\">　</span>市内のオフィス等の賃料及び利用料として補助対象者が支払う経費に100分の50を乗じた額を補助します。</p><p><span style=\"font-size: 12.8px;\">②雇用にかかる補助金</span></p><ol><li><span style=\"font-size: 12.8px;\">市内のオフィス等に勤務する市内居住の常時雇用者及び役員（交付の申請の日から遡って6箇月間以上継続して雇用・居住している者に限る）1人につき、1年度当たり10万円を補助します。</span></li><li><span style=\"font-size: 12.8px;\">補助対象者が「本市の産業政策に特に寄与する産業分野の企業」、「海外企業」、「京町家に入居する企業」のいずれかに該当する場合は、それぞれに該当するごとに補助額に2を乗じます。</span></li></ol><p><strong style=\"color: rgb(0, 111, 173);\">■申請方法</strong></p><p><span style=\"font-size: 12.8px;\">オフィス等の営業を開始する日の30日前までに、京都市企業立地促進制度補助金補助対象事業指定申請書（第1号様式）を市長に提出してください。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"font-size: 12.8px;\">京都市 産業観光局 企業誘致推進室</span></p><p><span style=\"font-size: 12.8px;\">電話：075-222-4239 FAX：075-222-3331</span></p><p><span style=\"font-size: 12.8px;\">メールアドレス：kigyoyc@city.kyoto.lg.jp</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■参照URL</strong></p><p><strong style=\"color: rgb(0, 111, 173);\">京都市HP（</strong><span style=\"font-size: 12.8px;\">京都市企業立地促進制度補助金［市内初進出支援制度］）</span></p><p><a href=\"https://www.city.kyoto.lg.jp/sankan/page/0000296639.html\" target=\"_blank\" style=\"color: rgb(1, 68, 134);\">https://www.city.kyoto.lg.jp/sankan/page/0000296639.html</a></p>",
-    "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい",
-    "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
-    "target_area_detail": null,
-    "subsidy_rate": null,
-    "project_end_deadline": null,
-    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFfMAP",
-    "request_reception_presence": "無",
-    "is_enable_multiple_request": false,
-    "institution_name": "京都市企業立地促進制度",
-    "attachments": []
-   },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXFiMAP",
@@ -494,7 +464,7 @@
     "institution_name": "京都市企業立地促進制度",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXFhMAP",
@@ -524,7 +494,7 @@
     "institution_name": "京都市企業立地促進制度",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXFgMAP",
@@ -554,7 +524,37 @@
     "institution_name": "京都市企業立地促進制度",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
+  },
+  {
+   "id": "a0WJ200000CDXFfMAP",
+   "sig": "f572b31b98e7",
+   "row": {
+    "acceptance_end_datetime": "2027-03-31T14:59:00.000Z",
+    "acceptance_start_datetime": "2025-03-31T15:00:00.000Z",
+    "id": "a0WJ200000CDXFfMAP",
+    "institution_name": null,
+    "name": "S-00007954",
+    "subsidy_max_limit": 70000000,
+    "target_area_search": "全国",
+    "target_number_of_employees": "従業員数の制約なし",
+    "title": "京都市企業立地促進制度補助金［市内初進出支援制度］"
+   },
+   "detail": {
+    "subsidy_catch_phrase": "企業の京都市への初進出を支援！オフィス賃料最大2,000万円、京都市内居住の社員等の人数に応じて最大5,000万円を補助します！",
+    "detail": "<p><strong style=\"font-size: 12.8px;\">※J グランツで本補助金の申請受付を行っておりません。申請手続き等の詳細については、以下 HP をご確認ください。 </strong></p><p><a href=\"https://www.city.kyoto.lg.jp/sankan/page/0000296639.html\" target=\"_blank\" style=\"color: rgb(4, 105, 193);\">https://www.city.kyoto.lg.jp/sankan/page/0000296639.html</a></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■目的・概要</strong></p><p><span style=\"font-size: 12.8px;\">京都市における企業の立地を促進し、産業基盤の強化とともに雇用の場を確保し、産業の振興及び労働者の雇用の安定に寄与することを目的として、市外企業が市内に初めてオフィス等を設置する場合に、市内居住の常時雇用者数に応じて補助金を交付します。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■応募資格</strong></p><p><strong style=\"color: rgb(0, 111, 173);\">《補助対象者》</strong></p><p><span style=\"font-size: 12.8px;\">補助金の交付を受けることができる方は、 既に市外に事業所を設置しており、かつ、過去2年の間、市内に事業所を設置していない企業であること。ただし、次に掲げる方は対象としません。</span></p><ol><li><span style=\"font-size: 12.8px;\">京都市暴力団排除条例第2条第4号に規定する暴力団員等又は同条第5号に規定する暴力団密接関係者</span></li><li><span style=\"font-size: 12.8px;\">風俗営業等の規制及び業務の適正化等に関する法律に規定する性風俗関連特殊営業及びそれらに類似する業種を営む者</span></li><li><span style=\"font-size: 12.8px;\">営業に関して必要な認可等を取得していない者</span></li><li><span style=\"font-size: 12.8px;\">市町村税を滞納している者</span></li><li><span style=\"font-size: 12.8px;\">本市が補助金を交付するに当たり、社会的な信頼性及び公平性を損なうおそれがある者</span></li></ol><p><strong style=\"color: rgb(0, 111, 173); font-size: 12.8px;\">《補助対象事業》</strong></p><p><span style=\"font-size: 12.8px;\">補助対象者が市内にオフィス等を設置する事業（賃貸借の場合は契約期間が1年以上であるなど、長期の設置が見込まれる事業に限る。）を対象とします。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■補助金上限額</strong></p><p><span style=\"font-size: 12.8px;\">①賃料にかかる補助金　1年度当たり1,000万円（2年度分合計で最大2,000万円）です。</span></p><p><span style=\"font-size: 12.8px;\">②雇用にかかる補助金　1年度当たり2,500万円（2年度分合計で最大5,000万円）です。</span></p><p><strong style=\"color: rgb(0, 111, 173);\">《補助率》</strong></p><p>①賃料<span style=\"font-size: 12.8px;\">にかかる補助金</span></p><p><span style=\"font-size: 12.8px;\">　</span>市内のオフィス等の賃料及び利用料として補助対象者が支払う経費に100分の50を乗じた額を補助します。</p><p><span style=\"font-size: 12.8px;\">②雇用にかかる補助金</span></p><ol><li><span style=\"font-size: 12.8px;\">市内のオフィス等に勤務する市内居住の常時雇用者及び役員（交付の申請の日から遡って6箇月間以上継続して雇用・居住している者に限る）1人につき、1年度当たり10万円を補助します。</span></li><li><span style=\"font-size: 12.8px;\">補助対象者が「本市の産業政策に特に寄与する産業分野の企業」、「海外企業」、「京町家に入居する企業」のいずれかに該当する場合は、それぞれに該当するごとに補助額に2を乗じます。</span></li></ol><p><strong style=\"color: rgb(0, 111, 173);\">■申請方法</strong></p><p><span style=\"font-size: 12.8px;\">オフィス等の営業を開始する日の30日前までに、京都市企業立地促進制度補助金補助対象事業指定申請書（第1号様式）を市長に提出してください。</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■問合せ先</strong></p><p><span style=\"font-size: 12.8px;\">京都市 産業観光局 企業誘致推進室</span></p><p><span style=\"font-size: 12.8px;\">電話：075-222-4239 FAX：075-222-3331</span></p><p><span style=\"font-size: 12.8px;\">メールアドレス：kigyoyc@city.kyoto.lg.jp</span></p><p><br></p><p><strong style=\"color: rgb(0, 111, 173);\">■参照URL</strong></p><p><strong style=\"color: rgb(0, 111, 173);\">京都市HP（</strong><span style=\"font-size: 12.8px;\">京都市企業立地促進制度補助金［市内初進出支援制度］）</span></p><p><a href=\"https://www.city.kyoto.lg.jp/sankan/page/0000296639.html\" target=\"_blank\" style=\"color: rgb(1, 68, 134);\">https://www.city.kyoto.lg.jp/sankan/page/0000296639.html</a></p>",
+    "use_purpose": "新たな事業を行いたい / 販路拡大・海外展開をしたい / 研究開発・実証事業を行いたい / 雇用・職場環境を改善したい",
+    "industry": "漁業 / 建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 複合サービス事業 / サービス業（他に分類されないもの） / 分類不能の産業 / 農業、林業 / 鉱業、採石業、砂利採取業 / 運輸業、郵便業 / 卸売業、小売業 / 金融業、保険業 / 不動産業、物品賃貸業 / 学術研究、専門・技術サービス業 / 宿泊業、飲食サービス業 / 生活関連サービス業、娯楽業 / 教育、学習支援業 / 医療、福祉",
+    "target_area_detail": null,
+    "subsidy_rate": null,
+    "project_end_deadline": null,
+    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXFfMAP",
+    "request_reception_presence": "無",
+    "is_enable_multiple_request": false,
+    "institution_name": "京都市企業立地促進制度",
+    "attachments": []
+   },
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDOsKMAX",
@@ -584,7 +584,7 @@
     "institution_name": "無線システム普及支援事業費等事業（携帯電話等エリア整備事業）",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0W2x000003QZLqEAO",
@@ -614,7 +614,7 @@
     "institution_name": "電波遮へい対策事業（トンネル）",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYurMAH",
@@ -647,7 +647,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYumMAH",
@@ -778,7 +778,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYuSMAX",
@@ -877,7 +877,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY9BMAX",
@@ -910,7 +910,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY96MAH",
@@ -943,7 +943,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY91MAH",
@@ -976,7 +976,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY89MAH",
@@ -1009,7 +1009,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY8DMAX",
@@ -1042,7 +1042,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY88MAH",
@@ -1075,7 +1075,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY7yMAH",
@@ -1108,7 +1108,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY7tMAH",
@@ -1141,7 +1141,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYvnMAH",
@@ -1251,7 +1251,7 @@
      "90 免許等申請確約書記載例.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYCrMAP",
@@ -1281,7 +1281,7 @@
     "institution_name": "地方創生支援利子補給金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXFjMAP",
@@ -1326,7 +1326,7 @@
      "99_整備計画書（記入例）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXENMA5",
@@ -1377,16 +1377,16 @@
      "60 免許申請確約書（記入例）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY72MAH",
-   "sig": "f7fa25783e15",
+   "sig": "cf14944d1b9c",
    "row": {
     "acceptance_end_datetime": "2027-03-30T15:00:00.000Z",
     "acceptance_start_datetime": "2026-04-14T15:00:00.000Z",
     "id": "a0WJ200000CDY72MAH",
-    "institution_name": "令和８年度東京港物流効率化等事業補助金",
+    "institution_name": null,
     "name": "S-00008484",
     "subsidy_max_limit": 272000000,
     "target_area_search": "全国",
@@ -1420,7 +1420,7 @@
      "委任状（記載例）.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDX4vMAH",
@@ -1450,7 +1450,7 @@
     "institution_name": "ものづくり補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDdABMA1",
@@ -1497,7 +1497,7 @@
      "【様式第12】補助金請求書.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDdA6MAL",
@@ -1551,7 +1551,7 @@
      "【様式第18】発行等支援状況報告書.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDd9xMAD",
@@ -1604,7 +1604,7 @@
      "【様式第11】交付額確定通知書.doc"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDd9wMAD",
@@ -1656,7 +1656,7 @@
      "【様式第15】（返還請求書）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDd5XMAT",
@@ -1708,7 +1708,7 @@
      "【様式第14】（返還請求書）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDL8JMAX",
@@ -1738,7 +1738,7 @@
     "institution_name": "脱炭素成長型経済構造移行推進対策費補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDc0YMAT",
@@ -1772,7 +1772,7 @@
      "交付申請書(一式)r1.zip"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDbyyMAD",
@@ -1802,7 +1802,7 @@
     "institution_name": "小樽市省エネルギー診断補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYSFMA5",
@@ -1832,7 +1832,7 @@
     "institution_name": "子育て支援型共同住宅推進事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYSAMA5",
@@ -1862,7 +1862,7 @@
     "institution_name": "子育て支援型共同住宅推進事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000004PoIfUAK",
@@ -2104,6 +2104,36 @@
    "detail_fetched": "2026-12-11"
   },
   {
+   "id": "a0WfQ000004F3t9UAC",
+   "sig": "d2328db62b0e",
+   "row": {
+    "acceptance_end_datetime": "2027-02-15T03:00:00.000Z",
+    "acceptance_start_datetime": "2026-12-14T01:00:00.000Z",
+    "id": "a0WfQ000004F3t9UAC",
+    "institution_name": null,
+    "name": "S-00010062",
+    "subsidy_max_limit": 0,
+    "target_area_search": "全国",
+    "target_number_of_employees": "従業員数の制約なし",
+    "title": "「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募"
+   },
+   "detail": {
+    "subsidy_catch_phrase": null,
+    "detail": "<p><span style=\"font-size: 16px;\">国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）は、「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の実施者を広く一般に公募いたします。本件について受託を希望する方は、NEDO HPをご確認いただき御応募ください。</span></p><p><a href=\"https://www.nedo.go.jp/koubo/NA2_100294.html\" rel=\"noopener noreferrer\" target=\"_blank\" style=\"font-size: 16px;\">https://www.nedo.go.jp/koubo/NA2_100294.html</a></p>",
+    "use_purpose": "研究開発・実証事業を行いたい",
+    "industry": "学術研究、専門・技術サービス業",
+    "target_area_detail": null,
+    "subsidy_rate": null,
+    "project_end_deadline": null,
+    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC",
+    "request_reception_presence": "有",
+    "is_enable_multiple_request": true,
+    "institution_name": "調査等",
+    "attachments": []
+   },
+   "detail_fetched": "2026-12-14"
+  },
+  {
    "id": "a0WfQ000004PHPxUAO",
    "sig": "d223e1b6800d",
    "row": {
@@ -2179,7 +2209,7 @@
     "institution_name": "受動喫煙防止対策助成金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDZDCMA5",
@@ -2214,7 +2244,7 @@
      "提出資料総括表.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000004MnxRUAS",
@@ -2324,7 +2354,7 @@
      "R8様式第1-4_財産処分.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYSPMA5",
@@ -2354,7 +2384,7 @@
     "institution_name": "子育て支援型共同住宅推進事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDXRpMAP",
@@ -2395,7 +2425,7 @@
      "⑧様式第11_取得財産管理台帳（実績申請）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYq2MAH",
@@ -2427,7 +2457,7 @@
      "R8交付要領.pdf"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000004LT4jUAG",
@@ -2460,6 +2490,39 @@
    "detail_fetched": "2026-12-09"
   },
   {
+   "id": "a0WfQ000004XbmTUAS",
+   "sig": "7a2a3608951d",
+   "row": {
+    "acceptance_end_datetime": "2027-01-22T03:00:00.000Z",
+    "acceptance_start_datetime": "2026-12-14T03:00:00.000Z",
+    "id": "a0WfQ000004XbmTUAS",
+    "institution_name": null,
+    "name": "S-00010138",
+    "subsidy_max_limit": 4000000000,
+    "target_area_search": "全国",
+    "target_number_of_employees": "従業員数の制約なし",
+    "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）"
+   },
+   "detail": {
+    "subsidy_catch_phrase": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+    "detail": "<p><strong style=\"color: rgb(0, 0, 0);\">■目的・概要</strong></p><p><span style=\"color: rgb(0, 0, 0);\">グローバルサウス諸国との連携強化は、日本の経済成長、経済安全保障、国際秩序の形成にとって非常に重要である。日本はグローバルサウス諸国と協力を深めることで、高い成長が期待されるグローバルサウス市場を取り込み、相互の経済成長を促進できる。また、日本はグローバルサウス諸国から重要な物資を調達することで供給リスクを分散し、サプライチェーンを多元化することで、日本の経済安全保障を強化することができる。さらにグローバルサウス諸国と連携しなら国際的な課題に対して取り組むことで、ルールに基づく公正な国際秩序を維持・強化していくことも期待できる。一方、グローバルサウス諸国ではインフラ整備の遅れや人材確保の難しさ、政情不安などの課題があり、日本企業の進出が十分に進んでいるとは言えず、拡大の余地を残してきた。今後のグローバルサウス諸国の成長のためには、それぞれの国や地域の発展段階に応じた社会課題を特定し、日本企業の技術やノウハウを活かした解決策を提供する支援が相手国・日本の双方にとって重要である。このような背景の下、AMEICC 事務局は日本政府と協力し GX（グリーントランスフォーメーション）、DX（デジタルトランスフォーメーション）、ヘルスケアなどの分野において、社会課題解決に取り組むことによって得られる知見を日本企業の成長に還元させること、日本の高度技術を海外展開させること、そしてサプライチェーンを強靱にすることを目的として、令和５年度補正予算を活用して「グローバルサウス未来志向型共創等事業 (大型実証 ASEAN加盟国)」を実施してきた。この度、令和６年度補正予算により ASEAN 地域を含むグローバルサウスの課題解決を図る事業を継続することとなった。この取り組みにより日本の経済安全保障（サプライチェーン強靱化等）の確保及び日本国内のイノベーション創出（GX/DX）等による国内産業活性化、並びに ASEAN 地域との経済連携強化を実現することを目指す。</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">■補助額</strong></p><p><span style=\"color: rgb(0, 0, 0);\">５億円超、上限４０億円以下</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">■応募資格</strong></p><p><span style=\"color: rgb(0, 0, 0);\">以下を主とする要件を満たす、日本企業がASEAN加盟国で行う実証事業を対象といたします。その他の要件に関しては「公募要領」をご確認ください</span></p><p><span style=\"color: rgb(0, 0, 0);\">（１）実証事業であること</span></p><p><span style=\"color: rgb(0, 0, 0);\">実証事業とは、実地に適用可能な段階にある技術・システム・制度などを、ASEAN加盟国において、その有効性や経済性などを確認することを指します（事業化に向けたスケール化を目指す実証です）。なお、本事業は研究開発支援及び設備取得を支援する事業ではありません。</span></p><p><span style=\"color: rgb(0, 0, 0);\">（２）対象分野に該当すること</span></p><p><span style=\"color: rgb(0, 0, 0);\">以下のいずれかの分野に関する案件を対象とします。</span></p><p><span style=\"color: rgb(0, 0, 0);\">①GX分野：化石燃料からクリーンなエネルギー利用への転換等GHG排出削減を図る案件</span></p><p><span style=\"color: rgb(0, 0, 0);\">②DX分野：デジタル技術を用いて、ビジネスモデルの変革を図る案件</span></p><p><span style=\"color: rgb(0, 0, 0);\">③経済安全保障分野：「経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令」第七条の規定に基づき、「経済施策を一体的に講ずることによる安全保障の確保の推進に関する法律施行令」第一条で指定された物資である「特定重要物資」のうち、公募要領別表２「特定重要物資の対象となる品目」に示す対象となる品目に係る案件</span></p><p><span style=\"color: rgb(0, 0, 0);\">（３）対象となる事業類型に該当すること</span></p><p><span style=\"color: rgb(0, 0, 0);\">補助対象となる以下の３つの事業類型のうち、いずれかに該当する必要があります。複数の類型に当てはまる事業での応募も可能です。複数の類型に当てはまる場合は、申請時には最も当てはまると思う類型一つを選び、ご提出ください。なお、複数の類型に当てはまる旨を申請書類にてご説明頂いた場合は、内容により加点となる場合もあります。</span></p><p><span style=\"color: rgb(0, 0, 0);\">類型１：我が国のイノベーション創出につながる共創型</span></p><p><span style=\"color: rgb(0, 0, 0);\">類型２：日本の高度技術海外展開型</span></p><p><span style=\"color: rgb(0, 0, 0);\">類型３：サプライチェーン強靱化型</span></p><p><br></p><p><strong style=\"color: rgb(0, 0, 0);\">■問合せ先</strong></p><p>令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）事業支援事務局</p><p><span style=\"color: rgb(0, 0, 0);\">E-mail：</span><a href=\"mailto:gs_asean_info@tohmatsu.co.jp\" rel=\"noopener noreferrer\" target=\"_blank\">gs_asean_info@tohmatsu.co.jp</a></p><p>※本事業に関するお問い合わせがある場合、遅くとも令和9年1月15日（金）12:00までにお寄せください。</p>",
+    "use_purpose": "販路拡大・海外展開をしたい",
+    "industry": "建設業 / 製造業 / 電気・ガス・熱供給・水道業 / 情報通信業 / 卸売業、小売業 / 金融業、保険業 / 学術研究、専門・技術サービス業 / 生活関連サービス業、娯楽業 / 医療、福祉",
+    "target_area_detail": "全国",
+    "subsidy_rate": "中小企業２／３、中小企業以外１／２",
+    "project_end_deadline": null,
+    "front_subsidy_detail_page_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS",
+    "request_reception_presence": "有",
+    "is_enable_multiple_request": false,
+    "institution_name": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+    "attachments": [
+     "令和７年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）（第二回）_公募要領.pdf",
+     "令和７年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）（第二回）_交付規程.pdf"
+    ]
+   },
+   "detail_fetched": "2026-12-14"
+  },
+  {
    "id": "a0WfQ000004HcxpUAC",
    "sig": "c1d4a7c28334",
    "row": {
@@ -2485,9 +2548,13 @@
     "request_reception_presence": "有",
     "is_enable_multiple_request": true,
     "institution_name": "グローバルサウス未来志向型共創等事業費補助金",
-    "attachments": []
+    "attachments": [
+     "募集要領.pdf",
+     "交付規程 .pdf",
+     "様式一式.zip"
+    ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDeC1MAL",
@@ -2517,7 +2584,7 @@
     "institution_name": "P23021_ディープテック・スタートアップ支援基金／国際共同研究開発",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDWZ9MAP",
@@ -2547,7 +2614,7 @@
     "institution_name": "脱炭素成長型経済構造移行推進対策費補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ0000046M0LUAU",
@@ -2637,7 +2704,7 @@
     "institution_name": "住宅・建築物カーボンニュートラル総合推進事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY7KMAX",
@@ -2667,7 +2734,7 @@
     "institution_name": "住宅・建築物カーボンニュートラル総合推進事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDHQZMA5",
@@ -2707,7 +2774,7 @@
      "（参考）よくある質問_R0804.DOCX"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDY6KMAX",
@@ -2737,7 +2804,7 @@
     "institution_name": "実証実験補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDVkeMAH",
@@ -2857,7 +2924,7 @@
     "institution_name": "二酸化炭素排出抑制対策事業費等補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000003cAFxUAM",
@@ -2887,7 +2954,7 @@
     "institution_name": "二酸化炭素排出抑制対策事業費等補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ0000043Od4UAE",
@@ -2917,7 +2984,7 @@
     "institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000003xRGzUAM",
@@ -2982,7 +3049,7 @@
     "institution_name": "INPIT事業再編計画支援事業補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WJ200000CDYC7MAP",
@@ -3031,7 +3098,7 @@
      "R8【様式第15】事業報告書(第15条関係）.docx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000003pvCDUAY",
@@ -3061,7 +3128,7 @@
     "institution_name": "重要鉱物に係るサプライチェーン強靱化事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000003qLZhUAM",
@@ -3121,7 +3188,7 @@
     "institution_name": "建築物等のZEB化・省CO2化普及加速事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000003kEuHUAU",
@@ -3216,7 +3283,7 @@
      "【中間手続補助】様式第1別紙（試験研究機関（大学等）用）ｒ.xlsx"
     ]
    },
-   "detail_fetched": "2026-12-06"
+   "detail_fetched": "2026-12-14"
   },
   {
    "id": "a0WfQ000003dVevUAE",
@@ -7439,40 +7506,6 @@
    "detail_fetched": null
   },
   {
-   "id": "a0WJ200000CDapiMAD",
-   "sig": "a2ac07e02e16",
-   "row": {
-    "acceptance_end_datetime": "2026-07-24T08:30:00.000Z",
-    "acceptance_start_datetime": "2026-06-19T06:00:00.000Z",
-    "id": "a0WJ200000CDapiMAD",
-    "institution_name": null,
-    "name": "S-00009343",
-    "subsidy_max_limit": 8000000,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_専門家活用枠(買い手支援類型／売り手支援類型)"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDaphMAD",
-   "sig": "d9cd8b61fd43",
-   "row": {
-    "acceptance_end_datetime": "2026-07-24T08:30:00.000Z",
-    "acceptance_start_datetime": "2026-06-19T06:00:00.000Z",
-    "id": "a0WJ200000CDaphMAD",
-    "institution_name": null,
-    "name": "S-00009342",
-    "subsidy_max_limit": 3000000,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_廃業・再チャレンジ枠"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
    "id": "a0WJ200000CDapgMAD",
    "sig": "35561443e9f5",
    "row": {
@@ -7553,6 +7586,40 @@
     "target_area_search": "全国",
     "target_number_of_employees": "従業員数の制約なし",
     "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_専門家活用枠(買い手支援類型-100億企業特例)"
+   },
+   "detail": null,
+   "detail_fetched": null
+  },
+  {
+   "id": "a0WJ200000CDapiMAD",
+   "sig": "a2ac07e02e16",
+   "row": {
+    "acceptance_end_datetime": "2026-07-24T08:30:00.000Z",
+    "acceptance_start_datetime": "2026-06-19T06:00:00.000Z",
+    "id": "a0WJ200000CDapiMAD",
+    "institution_name": null,
+    "name": "S-00009343",
+    "subsidy_max_limit": 8000000,
+    "target_area_search": "全国",
+    "target_number_of_employees": "従業員数の制約なし",
+    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_専門家活用枠(買い手支援類型／売り手支援類型)"
+   },
+   "detail": null,
+   "detail_fetched": null
+  },
+  {
+   "id": "a0WJ200000CDaphMAD",
+   "sig": "d9cd8b61fd43",
+   "row": {
+    "acceptance_end_datetime": "2026-07-24T08:30:00.000Z",
+    "acceptance_start_datetime": "2026-06-19T06:00:00.000Z",
+    "id": "a0WJ200000CDaphMAD",
+    "institution_name": null,
+    "name": "S-00009342",
+    "subsidy_max_limit": 3000000,
+    "target_area_search": "全国",
+    "target_number_of_employees": "従業員数の制約なし",
+    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_廃業・再チャレンジ枠"
    },
    "detail": null,
    "detail_fetched": null
@@ -8947,40 +9014,6 @@
     "target_area_search": "全国",
     "target_number_of_employees": "従業員数の制約なし",
     "title": "「新たな価値への共感形成に関する調査」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDa4CMAT",
-   "sig": "e022e55d5581",
-   "row": {
-    "acceptance_end_datetime": "2026-06-16T11:30:00.000Z",
-    "acceptance_start_datetime": "2026-06-11T02:00:00.000Z",
-    "id": "a0WJ200000CDa4CMAT",
-    "institution_name": null,
-    "name": "S-00009269",
-    "subsidy_max_limit": 141502000,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "令和８年度「都市ガス分野の災害対応・レジリエンス強化に係る支援事業費補助金」（執行団体公募）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYY4MAP",
-   "sig": "4c0ef0ad2c3c",
-   "row": {
-    "acceptance_end_datetime": "2026-06-16T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-18T01:00:00.000Z",
-    "id": "a0WJ200000CDYY4MAP",
-    "institution_name": null,
-    "name": "S-00008819",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「ポスト5G情報通信システム基盤強化研究開発事業／ロボット基盤モデルの研究開発（GENIAC）（補助）」（多用途ロボット等を含む）の公募"
    },
    "detail": null,
    "detail_fetched": null

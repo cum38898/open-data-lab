@@ -2,7 +2,7 @@
  "id": "genai",
  "queries": ["生成AI"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-13T17:42+09:00",
+ "fetched_at": "2026-12-14T18:04+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122215206X00720261124_017", "2026-11-24", "参", "法務委員会", "山谷えり子", "自由民主党・無所属の会", null, 0],
