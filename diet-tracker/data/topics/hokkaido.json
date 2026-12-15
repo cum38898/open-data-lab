@@ -2,7 +2,7 @@
  "id": "hokkaido",
  "queries": ["北海道"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-14T18:05+09:00",
+ "fetched_at": "2026-12-16T00:03+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122204319X00420261125_073", "2026-11-25", "衆", "国土交通委員会", "臼木秀剛", "国民民主党・無所属クラブ", null, 0],

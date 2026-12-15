@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T18:03+09:00",
+ "generated": "2026-12-16T00:01+09:00",
  "items": [
   {
    "id": "a0WJ200000CDOuuMAH",
@@ -331,7 +331,7 @@
     "institution_name": "ものづくり補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-07"
+   "detail_fetched": "2026-12-16"
   },
   {
    "id": "a0WfQ000003aZqLUAU",
@@ -368,7 +368,7 @@
      "（第5号様式）補助金交付請求書.docx"
     ]
    },
-   "detail_fetched": "2026-12-08"
+   "detail_fetched": "2026-12-16"
   },
   {
    "id": "a0WJ200000CDYSUMA5",
@@ -1982,7 +1982,7 @@
      "11.　暴力団排除に関する誓約書.doc"
     ]
    },
-   "detail_fetched": "2026-12-08"
+   "detail_fetched": "2026-12-16"
   },
   {
    "id": "a0WJ200000CDYk0MAH",
@@ -2674,7 +2674,7 @@
     "institution_name": "P23004_競争的な水素サプライチェーン構築に向けた技術開発事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-08"
+   "detail_fetched": "2026-12-16"
   },
   {
    "id": "a0WJ200000CDZ2OMAX",
@@ -2864,7 +2864,7 @@
     "institution_name": "SDS電子化補助金事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-07"
+   "detail_fetched": "2026-12-16"
   },
   {
    "id": "a0WJ200000CDa1bMAD",
@@ -3019,7 +3019,7 @@
      "様式第1別紙（試験研究機関等（大学等）申請用）●●●(●●●には申請者名を入れてください).xlsx"
     ]
    },
-   "detail_fetched": "2026-12-08"
+   "detail_fetched": "2026-12-16"
   },
   {
    "id": "a0WJ200000CDYBxMAP",
@@ -7506,18 +7506,18 @@
    "detail_fetched": null
   },
   {
-   "id": "a0WJ200000CDapgMAD",
-   "sig": "35561443e9f5",
+   "id": "a0WJ200000CDaphMAD",
+   "sig": "d9cd8b61fd43",
    "row": {
     "acceptance_end_datetime": "2026-07-24T08:30:00.000Z",
     "acceptance_start_datetime": "2026-06-19T06:00:00.000Z",
-    "id": "a0WJ200000CDapgMAD",
+    "id": "a0WJ200000CDaphMAD",
     "institution_name": null,
-    "name": "S-00009341",
-    "subsidy_max_limit": 10000000,
+    "name": "S-00009342",
+    "subsidy_max_limit": 3000000,
     "target_area_search": "全国",
     "target_number_of_employees": "従業員数の制約なし",
-    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_事業承継促進枠"
+    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_廃業・再チャレンジ枠"
    },
    "detail": null,
    "detail_fetched": null
@@ -7608,18 +7608,18 @@
    "detail_fetched": null
   },
   {
-   "id": "a0WJ200000CDaphMAD",
-   "sig": "d9cd8b61fd43",
+   "id": "a0WJ200000CDapgMAD",
+   "sig": "35561443e9f5",
    "row": {
     "acceptance_end_datetime": "2026-07-24T08:30:00.000Z",
     "acceptance_start_datetime": "2026-06-19T06:00:00.000Z",
-    "id": "a0WJ200000CDaphMAD",
+    "id": "a0WJ200000CDapgMAD",
     "institution_name": null,
-    "name": "S-00009342",
-    "subsidy_max_limit": 3000000,
+    "name": "S-00009341",
+    "subsidy_max_limit": 10000000,
     "target_area_search": "全国",
     "target_number_of_employees": "従業員数の制約なし",
-    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_廃業・再チャレンジ枠"
+    "title": "中小企業生産性革命推進事業_事業承継・M&A補助金(15次公募)_事業承継促進枠"
    },
    "detail": null,
    "detail_fetched": null
@@ -8963,57 +8963,6 @@
     "target_area_search": "全国",
     "target_number_of_employees": "従業員数の制約なし",
     "title": "「ＮＥＤＯ研究開発資産保全のための包括保険付保等に係る検討調査」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYuNMAX",
-   "sig": "fcf4ea9680aa",
-   "row": {
-    "acceptance_end_datetime": "2026-06-18T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-15T06:00:00.000Z",
-    "id": "a0WJ200000CDYuNMAX",
-    "institution_name": null,
-    "name": "S-00009123",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "令和 8 年度 情報処理・サービス・製造産業事業費補助金（重要鉱物に係るサプライチェーン強靱化事業）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYrNMAX",
-   "sig": "f77494f46379",
-   "row": {
-    "acceptance_end_datetime": "2026-06-18T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-29T04:00:00.000Z",
-    "id": "a0WJ200000CDYrNMAX",
-    "institution_name": null,
-    "name": "S-00009091",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "【観光庁】観光需要分散のための地域観光資源のコンテンツ化促進事業（二次公募）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYjvMAH",
-   "sig": "297bbcb86097",
-   "row": {
-    "acceptance_end_datetime": "2026-06-18T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-27T01:00:00.000Z",
-    "id": "a0WJ200000CDYjvMAH",
-    "institution_name": null,
-    "name": "S-00009003",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「新たな価値への共感形成に関する調査」の公募"
    },
    "detail": null,
    "detail_fetched": null
