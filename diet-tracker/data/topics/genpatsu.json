@@ -2,7 +2,7 @@
  "id": "genpatsu",
  "queries": ["原発"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-17T10:28+09:00",
+ "fetched_at": "2026-12-18T08:43+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122205387X00320261124_124", "2026-11-24", "衆", "東日本大震災復興及び原子力問題調査特別委員会", "辰巳孝太郎", "日本共産党", null, 0],
