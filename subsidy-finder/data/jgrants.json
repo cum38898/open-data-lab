@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:14+09:00",
+ "generated": "2026-12-17T10:27+09:00",
  "items": [
   {
    "id": "a0WJ200000CDOuuMAH",
@@ -881,12 +881,12 @@
   },
   {
    "id": "a0WJ200000CDY9BMAX",
-   "sig": "4c5efdcbf676",
+   "sig": "c222412b5071",
    "row": {
     "acceptance_end_datetime": "2027-03-31T09:00:00.000Z",
     "acceptance_start_datetime": "2026-03-25T00:00:00.000Z",
     "id": "a0WJ200000CDY9BMAX",
-    "institution_name": "休廃止鉱山鉱害防止等工事費補助金",
+    "institution_name": null,
     "name": "S-00008513",
     "subsidy_max_limit": 1123811000,
     "target_area_search": "全国",
@@ -910,16 +910,16 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-14"
+   "detail_fetched": "2026-12-17"
   },
   {
    "id": "a0WJ200000CDY96MAH",
-   "sig": "a53f76aefef1",
+   "sig": "0e52ce30d442",
    "row": {
     "acceptance_end_datetime": "2027-03-31T09:00:00.000Z",
     "acceptance_start_datetime": "2026-03-25T00:00:00.000Z",
     "id": "a0WJ200000CDY96MAH",
-    "institution_name": "休廃止鉱山鉱害防止等工事費補助金",
+    "institution_name": null,
     "name": "S-00008512",
     "subsidy_max_limit": 1123811000,
     "target_area_search": "全国",
@@ -943,7 +943,7 @@
      "休廃止鉱山鉱害防止等工事費補助金交付要綱様式r.pdf"
     ]
    },
-   "detail_fetched": "2026-12-14"
+   "detail_fetched": "2026-12-17"
   },
   {
    "id": "a0WJ200000CDY91MAH",
@@ -2487,7 +2487,7 @@
     "institution_name": "ポスト５Ｇ情報通信システム基盤強化研究開発事業",
     "attachments": []
    },
-   "detail_fetched": "2026-12-09"
+   "detail_fetched": "2026-12-17"
   },
   {
    "id": "a0WfQ000004XbmTUAS",
@@ -2834,7 +2834,7 @@
     "institution_name": "ものづくり補助金",
     "attachments": []
    },
-   "detail_fetched": "2026-12-09"
+   "detail_fetched": "2026-12-17"
   },
   {
    "id": "a0WfQ000003qLZhUAM",
@@ -8708,261 +8708,6 @@
     "target_area_search": "北海道 / 宮城県 / 茨城県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 愛知県 / 滋賀県 / 京都府 / 大阪府 / 兵庫県 / 広島県 / 福岡県 / 佐賀県",
     "target_number_of_employees": "従業員数の制約なし",
     "title": "既存住宅流通活性化緊急促進事業"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYnLMAX",
-   "sig": "b24bebf71645",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYnLMAX",
-    "institution_name": null,
-    "name": "S-00009049",
-    "subsidy_max_limit": 5000000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（市場対応型製品開発支援事業【共同研究開発】）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYnGMAX",
-   "sig": "845f1a356362",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYnGMAX",
-    "institution_name": null,
-    "name": "S-00009048",
-    "subsidy_max_limit": 5000000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（市場対応型製品開発支援事業【特定産業分野】）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYnBMAX",
-   "sig": "8e0330de6173",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYnBMAX",
-    "institution_name": null,
-    "name": "S-00009047",
-    "subsidy_max_limit": 3000000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（市場対応型製品開発支援事業【一般】）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYn1MAH",
-   "sig": "cfb1886889e1",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYn1MAH",
-    "institution_name": null,
-    "name": "S-00009045",
-    "subsidy_max_limit": 600000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（産業人材育成支援事業【テレワーク導入】）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYmhMAH",
-   "sig": "dfe17850db44",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYmhMAH",
-    "institution_name": null,
-    "name": "S-00009041",
-    "subsidy_max_limit": 500000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（産業人材育成支援事業【派遣】）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDXshMAH",
-   "sig": "7c40aaff5ea1",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-29T06:00:00.000Z",
-    "id": "a0WJ200000CDXshMAH",
-    "institution_name": null,
-    "name": "S-00008285",
-    "subsidy_max_limit": 20000000,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "IP360 海外展開支援（プロモーション支援）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDXsXMAX",
-   "sig": "a566af18d043",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-29T06:00:00.000Z",
-    "id": "a0WJ200000CDXsXMAX",
-    "institution_name": null,
-    "name": "S-00008283",
-    "subsidy_max_limit": 200000000,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "IP360 海外展開支援（IP・エコシステム世界展開支援）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYqgMAH",
-   "sig": "6395435ce3ab",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-25T01:00:00.000Z",
-    "id": "a0WJ200000CDYqgMAH",
-    "institution_name": null,
-    "name": "S-00009086",
-    "subsidy_max_limit": 10000000,
-    "target_area_search": "全国 / 海外",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "令和8年度 重要市場の商流維持・拡大対策事業"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYmmMAH",
-   "sig": "67490c9d0b3e",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYmmMAH",
-    "institution_name": null,
-    "name": "S-00009042",
-    "subsidy_max_limit": 500000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（産業人材育成支援事業【招へい】）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYmXMAX",
-   "sig": "ae8d8644dd86",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T08:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-07T00:00:00.000Z",
-    "id": "a0WJ200000CDYmXMAX",
-    "institution_name": null,
-    "name": "S-00009039",
-    "subsidy_max_limit": 1000000,
-    "target_area_search": "北海道",
-    "target_number_of_employees": "300名以下",
-    "title": "2026年度「中小企業競争力強化促進事業業」（コンサルタント等招へい支援事業）"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDZXgMAP",
-   "sig": "11e769375c29",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-06-05T01:00:00.000Z",
-    "id": "a0WJ200000CDZXgMAP",
-    "institution_name": null,
-    "name": "S-00009222",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「競争的な水素サプライチェーン構築に向けた技術開発事業／総合調査研究／水素ステーションにおける合理的な日常点検実施に向けたガイドライン策定調査」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYoyMAH",
-   "sig": "6518e99bce33",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-05-20T01:00:00.000Z",
-    "id": "a0WJ200000CDYoyMAH",
-    "institution_name": null,
-    "name": "S-00009067",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「ＮＥＤＯ研究開発資産管理業務の高度化に向けた検討に係る調査事業／ＮＥＤＯ研究開発資産を用いた成果最大化に向けた先行事例調査」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYpnMAH",
-   "sig": "eb460aba3b5b",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-06-01T01:00:00.000Z",
-    "id": "a0WJ200000CDYpnMAH",
-    "institution_name": null,
-    "name": "S-00009075",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「植物資源を基盤とした地域循環型バイオ産業に関する調査（2026年度 バイオエコノミー分野の定点観測調査）」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYn6MAH",
-   "sig": "3a5547f70f96",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-06-05T01:00:00.000Z",
-    "id": "a0WJ200000CDYn6MAH",
-    "institution_name": null,
-    "name": "S-00009046",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「地熱発電の導入拡大に向けた技術開発戦略等に係る調査・分析（2026年度）」の公募"
-   },
-   "detail": null,
-   "detail_fetched": null
-  },
-  {
-   "id": "a0WJ200000CDYrSMAX",
-   "sig": "39dbd4f37fd0",
-   "row": {
-    "acceptance_end_datetime": "2026-06-19T03:00:00.000Z",
-    "acceptance_start_datetime": "2026-06-05T01:00:00.000Z",
-    "id": "a0WJ200000CDYrSMAX",
-    "institution_name": null,
-    "name": "S-00009092",
-    "subsidy_max_limit": 0,
-    "target_area_search": "全国",
-    "target_number_of_employees": "従業員数の制約なし",
-    "title": "「ＮＥＤＯ研究開発資産保全のための包括保険付保等に係る検討調査」の公募"
    },
    "detail": null,
    "detail_fetched": null

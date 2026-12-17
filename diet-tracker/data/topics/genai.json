@@ -2,7 +2,7 @@
  "id": "genai",
  "queries": ["生成AI"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-16T18:15+09:00",
+ "fetched_at": "2026-12-17T10:28+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122203815X00420261204_050", "2026-12-04", "衆", "安全保障委員会", "吉田宣弘", "中道", null, 0],
