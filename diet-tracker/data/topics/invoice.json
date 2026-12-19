@@ -2,7 +2,7 @@
  "id": "invoice",
  "queries": ["インボイス"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-19T08:47+09:00",
+ "fetched_at": "2026-12-20T08:08+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122215392X00220261113_139", "2026-11-13", "参", "消費税・支援金法案に関する特別委員会", "大島九州男", "いのちの党", null, 0],

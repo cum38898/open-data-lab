@@ -2,7 +2,7 @@
  "id": "genpatsu",
  "queries": ["原発"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-19T08:47+09:00",
+ "fetched_at": "2026-12-20T08:09+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122204080X00820261125_081", "2026-11-25", "衆", "経済産業委員会", "鈴木義弘", "国民民主党・無所属クラブ", null, 0],

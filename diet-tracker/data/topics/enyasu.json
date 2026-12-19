@@ -2,7 +2,7 @@
  "id": "enyasu",
  "queries": ["円安"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-19T08:47+09:00",
+ "fetched_at": "2026-12-20T08:08+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122203895X00320261209_080", "2026-12-09", "衆", "沖縄及び北方問題に関する特別委員会", "許斐亮太郎", "国民民主党・無所属クラブ", null, 0],
