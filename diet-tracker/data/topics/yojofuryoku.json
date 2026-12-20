@@ -2,7 +2,7 @@
  "id": "yojofuryoku",
  "queries": ["洋上風力"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-20T08:09+09:00",
+ "fetched_at": "2026-12-21T08:40+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214103X00120261211_016", "2026-12-11", "参", "決算委員会", "羽田次郎", "立憲民主・無所属", null, 0],

@@ -2,7 +2,7 @@
  "id": "chinage",
  "queries": ["賃上げ"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-20T08:08+09:00",
+ "fetched_at": "2026-12-21T08:39+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214080X00620261126_056", "2026-11-26", "参", "経済産業委員会", "森本真治", "立憲民主・無所属", null, 0],
