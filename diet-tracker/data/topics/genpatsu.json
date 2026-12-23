@@ -2,7 +2,7 @@
  "id": "genpatsu",
  "queries": ["原発"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-22T11:15+09:00",
+ "fetched_at": "2026-12-23T09:34+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214080X00820261203_041", "2026-12-03", "参", "経済産業委員会", "福士珠美", "立憲民主・無所属", null, 0],
