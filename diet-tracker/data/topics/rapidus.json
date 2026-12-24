@@ -2,7 +2,7 @@
  "id": "rapidus",
  "queries": ["ラピダス"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-23T09:34+09:00",
+ "fetched_at": "2026-12-24T09:29+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122204080X00620261113_018", "2026-11-13", "衆", "経済産業委員会", "山岡達丸", "中道", null, 0],
