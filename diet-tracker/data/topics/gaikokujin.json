@@ -2,7 +2,7 @@
  "id": "gaikokujin",
  "queries": ["外国人労働者", "育成就労"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-24T09:29+09:00",
+ "fetched_at": "2026-12-25T09:21+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214006X00520261208_052", "2026-12-08", "参", "環境委員会", "梅村みずほ", "参政党", null, 0],
