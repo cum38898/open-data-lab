@@ -2,7 +2,7 @@
  "id": "chinage",
  "queries": ["賃上げ"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-25T09:21+09:00",
+ "fetched_at": "2026-12-26T09:09+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122214080X00820261203_108", "2026-12-03", "参", "経済産業委員会", "吉田一生", null, "厚生労働省大臣官房審議官", 0],

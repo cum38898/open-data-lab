@@ -2,7 +2,7 @@
  "id": "genpatsu",
  "queries": ["原発"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-25T09:22+09:00",
+ "fetched_at": "2026-12-26T09:09+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122205007X00320261215_141", "2026-12-15", "衆", "農林水産委員会", "野間健", "中道", null, 0],

@@ -2,7 +2,7 @@
  "id": "invoice",
  "queries": ["インボイス"],
  "since": "2023-01-01",
- "fetched_at": "2026-12-25T09:21+09:00",
+ "fetched_at": "2026-12-26T09:09+09:00",
  "columns": ["id", "date", "house", "meeting", "speaker", "group", "position", "chair"],
  "rows": [
   ["122205254X01220261211_005", "2026-12-11", "衆", "本会議", "吉川里奈", "参政党", null, 0],
